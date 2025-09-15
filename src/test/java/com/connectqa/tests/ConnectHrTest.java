@@ -49,7 +49,7 @@ public class ConnectHrTest {
         // 3. Fill the form
             //3.1 Appartment Name
         By apartmentName = By.id("name");
-        wait.until(ExpectedConditions.visibilityOfElementLocated(apartmentName)).sendKeys("Test Accommodation 001");
+        wait.until(ExpectedConditions.visibilityOfElementLocated(apartmentName)).sendKeys("Test Accommodation 002");
 
             //3.2 Appartment Full Address
         By apartmentAddress = By.id("address");
