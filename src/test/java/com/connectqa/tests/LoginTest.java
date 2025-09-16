@@ -8,7 +8,7 @@ import org.testng.annotations.*;
 
 import java.time.Duration;
 
-public class ConnectHrTest {
+public class LoginTest {
     WebDriver driver;
     WebDriverWait wait;
 
@@ -71,7 +71,7 @@ public class ConnectHrTest {
         By numberOfRooms = By.id("number_of_rooms");
         wait.until(ExpectedConditions.visibilityOfElementLocated(numberOfRooms)).sendKeys("25");
 
-        // 4. Save
+        // 4. Save button
         By saveButton = By.xpath("//button[@type='submit']");
         safeClick(saveButton);
 
@@ -107,7 +107,7 @@ public class ConnectHrTest {
     @AfterClass
     public void teardown() {
         if (driver != null) {
-            driver.quit(); // keep commented for debugging
+            driver.quit();
         }
     }
 }
